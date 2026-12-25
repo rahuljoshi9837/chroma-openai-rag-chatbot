@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node -r ts-node/register --env-file=.env src/emb/project/MovieRecommender.ts"
+    "start": "node -r ts-node/register --env-file=.env src/chroma/RelevantInfo.ts"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +15,7 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "chromadb": "^3.5.0",
     "openai": "^4.104.0"
   }
 }
